@@ -1,0 +1,24 @@
+{
+  "TestK": {
+    "blades": {
+      "hello-world": {
+        "title": "Hello world blade"
+      }
+    }
+  },
+  "permissions": {
+    "test-k:access": "Open TestK menu",
+    "test-k:create": "Create TestK related data",
+    "test-k:read": "View TestK related data",
+    "test-k:update": "Update TestK related data",
+    "test-k:delete": "Delete TestK related data"
+  },
+  "settings": {
+    "TestK": {
+      "Enabled": {
+        "title": "TestK Enabled",
+        "description": "TestK Enabled setting"
+      }
+    }
+  }
+}
